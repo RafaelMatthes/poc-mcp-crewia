@@ -8,16 +8,11 @@ from mcp.client.streamable_http import streamable_http_client
 
 
 DEFAULT_TOOL_CANDIDATES = (
-    "query_ticket",
-    "fetch_ticket",
     "get_ticket",
-    "ticket_status",
-    "get_ticket_status",
 )
 
 DEFAULT_ARGUMENT_CANDIDATES = (
     "id",
-    "ticket_id",
 )
 
 
